@@ -65,7 +65,7 @@ node_cek_darah = DecisionNode(cek_health_rendah, action_bertahan, node_cek_musuh
 uji_NPC1 = [
     DataNPC(50, 2, False, False),
     DataNPC(50, 2, False, True),
-    DataNPC(50, 10, True, False),
+    DataNPC(50, 10, False, True),
     DataNPC(50, 10, True, True),
     DataNPC(5, 10, True, False),
 ]
